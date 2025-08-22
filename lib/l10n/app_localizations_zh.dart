@@ -12,7 +12,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get about => '关于';
 
   @override
-  String get alreadyAnAccountLogin => '已有账号?点击登录';
+  String get alreadyAnAccountLogin => '已有账号？点击登录';
 
   @override
   String get benefits => '福利';
